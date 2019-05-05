@@ -16,7 +16,7 @@ In order to attend meetings, chaperone, and participate in the RNRR team activit
 * For those who are renewing, if the renewal choice drop down doesn't work for you, 
 ![](https://user-images.githubusercontent.com/22385447/57189981-02be8400-6eca-11e9-9213-8854ac862291.png)
   * Put in a zip code and do the search. Then scroll to the very last entry on the very last page of results. It will be something like "choose later" or 'no troop'   Choose that one. 
-[fff](https://drive.google.com/drive/u/1/my-drive)
+[How to become a GS member and get a background check](https://drive.google.com/drive/u/1/my-drive)
 * Once you have your proof of registration and background check, please provide the parent responsible for Girl Scout forms a copy either via email, screen shot, or print out.
 
 ## Background check
