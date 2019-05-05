@@ -33,3 +33,11 @@ In order to attend meetings, chaperone, and participate in the RNRR team activit
       3. If you're not able to find the troop/camp/event you are looking for or the volunteer job is not showing,  you can choose "Unsure".
     * If the position requires a background clearance, you will receive an email from Asurint our background screening company with a link to do the background screening.
     * You will be notified by email once you have been cleared.
+
+# FIRST Registration for Girls
+## Parents will receive an email from the FIRST web registration system inviting you to register your child for either Team 25 (Rock N Roll) or Team 5218 (Javabots).  If you have children on both teams, you will receive multiple emails.
+## Please register your child and sign the consent form.  This consent and registration is required for participation in league or tournament play, and completing the consent process now meets this requirement for the entire season of FIRST events
+
+# FIRST Registration for Mentors
+## The FIRST registration system send you an invitation like the one below, to register as a Mentor for our teams.   You need to complete this process to appear on our roster and participate in team activities at competitions.  Please follow the instructions, register, and complete your release form
+![](https://drive.google.com/file/d/0B5mxFw-G_vmmNGpaMC1FVVhsZnZ1WmMwNHZzam5malBaUWgw/view)
