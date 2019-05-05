@@ -8,6 +8,7 @@
 In order to attend meetings, chaperone, and participate in the RNRR team activities parents and mentors must also be registered with Girl Scouts and background checked by Girl Scouts.
 
 [How to become a GS member and get a background check](https://drive.google.com/drive/u/1/my-drive)
+[how to blah](https://drive.google.com/file/d/0B5mxFw-G_vmmbDBNcUY3cjdJMllabUxXSkRUV2FMNXBjcjJB/view)
 
 ## Registration for parents and mentors
 * The correct process for volunteering as a mentor is to register as an Adult Girl Scout, pay membership dues, and complete a background check every 3 years. 
