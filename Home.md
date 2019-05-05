@@ -6,5 +6,10 @@
 
 ## Registration for parents and mentors
 * In order to attend meetings, chaperone, and participate in the RNRR team activities parents and mentors must also be registered with Girl Scouts and background checked by Girl Scouts.
+* If you have a MyGS account from a previous registration, click go to MyGS and renew it.  
+* If you don't have a MyGS account or don't know what that is, click the "Volunteer Today" button to register. 
 * http://girlscouts.secure.force.com/?utm_campaign=GSRecruitmentCampaign_sf&utm_medium=volunteer&utm_source=volunteer
+* http://www.girlscoutsla.org/en/for-volunteers/why-volunteer.html
+* For those who are renewing, if the renewal choice drop down doesn't work for you, 
+
 * Once you have your proof of registration and background check, please provide the parent responsible for Girl Scout forms a copy either via email, screen shot, or print out.
