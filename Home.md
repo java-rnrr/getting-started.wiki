@@ -6,6 +6,7 @@
 
 ## Requirements for Parents and Mentors
 In order to attend meetings, chaperone, and participate in the RNRR team activities parents and mentors must also be registered with Girl Scouts and background checked by Girl Scouts.
+
 [How to become a GS member and get a background check](https://drive.google.com/drive/u/1/my-drive)
 
 ## Registration for parents and mentors
