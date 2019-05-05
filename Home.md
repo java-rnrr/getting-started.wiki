@@ -27,8 +27,8 @@ In order to attend meetings, chaperone, and participate in the RNRR team activit
     * Login with the username you received in an email from GSGLA and your password. (If you never received this information, please contact customer care so we can re-trigger an email with your login information.)
     * Once in your Member Profile, go to the Membership tab.  In the participation column, press the green text that says "Add Role".
     * Search through the volunteer opportunity catalog for a volunteer position
-      # 1. If you are looking for a position in a specific troop, type in the troop number and leave the zip code blank
-      # 2. If you've been asked to be cleared for a camp or event, search by zip code 90017
-      # 3. If you're not able to find the troop/camp/event you are looking for or the volunteer job is not showing,  you can choose "Unsure".
+      1. If you are looking for a position in a specific troop, type in the troop number and leave the zip code blank
+      2. If you've been asked to be cleared for a camp or event, search by zip code 90017
+      3. If you're not able to find the troop/camp/event you are looking for or the volunteer job is not showing,  you can choose "Unsure".
     * If the position requires a background clearance, you will receive an email from Asurint our background screening company with a link to do the background screening.
     * You will be notified by email once you have been cleared.
