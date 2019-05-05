@@ -11,5 +11,5 @@
 * http://girlscouts.secure.force.com/?utm_campaign=GSRecruitmentCampaign_sf&utm_medium=volunteer&utm_source=volunteer
 * http://www.girlscoutsla.org/en/for-volunteers/why-volunteer.html
 * For those who are renewing, if the renewal choice drop down doesn't work for you, 
-![](https://github.com/java-rnrr/getting-started/issues/1)
+![](https://user-images.githubusercontent.com/22385447/57189981-02be8400-6eca-11e9-9213-8854ac862291.png)
 * Once you have your proof of registration and background check, please provide the parent responsible for Girl Scout forms a copy either via email, screen shot, or print out.
