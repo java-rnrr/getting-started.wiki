@@ -41,4 +41,4 @@ In order to attend meetings, chaperone, and participate in the RNRR team activit
 
 ## FIRST Registration for Mentors
 * he FIRST registration system send you an invitation like the one below, to register as a Mentor for our teams.   You need to complete this process to appear on our roster and participate in team activities at competitions.  Please follow the instructions, register, and complete your release form
-![](https://drive.google.com/file/d/0B5mxFw-G_vmmNGpaMC1FVVhsZnZ1WmMwNHZzam5malBaUWgw/view)
+[fff](https://drive.google.com/file/d/0B5mxFw-G_vmmNGpaMC1FVVhsZnZ1WmMwNHZzam5malBaUWgw/view)
